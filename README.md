@@ -68,15 +68,19 @@ A personal project currently in development.
 
 <!-- EDIT LATER: Replace the example entries below with real repository links and descriptions. -->
 
-> 🚧 Project showcases are being prepared. Repository links and details will be added here.
+### Billing App
 
-<!--
-### Project Name
-A concise description of the problem it solves and the technologies used.
+A billing app for managing customers, products, and invoices. It uses Supabase for authentication and secure data storage, with server-side bill calculations and a responsive dashboard.
 
-[![Source Code](https://img.shields.io/badge/Source_Code-111827?style=flat-square&logo=github&logoColor=white)](https://github.com/vikram1931/REPOSITORY_NAME)
-[![Live Demo](https://img.shields.io/badge/Live_Demo-0A66C2?style=flat-square&logo=vercel&logoColor=white)](https://YOUR_DEMO_URL)
--->
+![HTML5](https://img.shields.io/badge/HTML5-111827?style=flat-square&logo=html5&logoColor=E34F26)
+![Material UI](https://img.shields.io/badge/Material%20UI-007FFF?style=flat-square&logo=mui&logoColor=white) 
+![Supabase](https://img.shields.io/badge/Supabase-111827?style=flat-square&logo=supabase&logoColor=3FCF8E)
+![Redux](https://img.shields.io/badge/Redux-111827?style=flat-square&logo=redux&logoColor=764ABC)
+![React](https://img.shields.io/badge/React-111827?style=flat-square&logo=react&logoColor=61DAFB)
+
+[![Source Code](https://img.shields.io/badge/Source_Code-111827?style=flat-square&logo=github&logoColor=white)](https://github.com/vikram1931/Billing-app)
+[![Live Demo](https://img.shields.io/badge/Live_Demo-0A66C2?style=flat-square&logo=vercel&logoColor=white)](https://billingcustomers.netlify.app/)
+
 
 ## Connect
 
